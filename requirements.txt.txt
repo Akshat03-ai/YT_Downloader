@@ -1,0 +1,5 @@
+python
+yt-dlp
+ttkbootstrap
+Pillow
+requests
